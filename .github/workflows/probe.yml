@@ -1,0 +1,7 @@
+name: Runner probe
+on: workflow_dispatch
+jobs:
+  probe26:
+    runs-on: macos-26
+    steps:
+      - run: sw_vers; xcodebuild -version
